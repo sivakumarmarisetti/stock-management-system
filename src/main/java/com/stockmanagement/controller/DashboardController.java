@@ -25,4 +25,5 @@ public class DashboardController {
                 .data(dashboardService.getSummary())
                 .build();
     }
+
 }

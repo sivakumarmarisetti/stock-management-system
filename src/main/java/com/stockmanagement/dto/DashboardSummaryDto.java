@@ -11,4 +11,5 @@ public class DashboardSummaryDto {
     private long totalStockAdds;
     private long totalStockReduces;
     private long lowStockProducts;  // products with quantity < 10
+    private double totalInventoryValue;
 }

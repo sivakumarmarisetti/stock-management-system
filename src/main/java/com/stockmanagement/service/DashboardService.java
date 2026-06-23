@@ -23,6 +23,7 @@ public class DashboardService {
                 .totalStockAdds(stockHistoryRepository.countByOperationType(StockOperationType.ADD))
                 .totalStockReduces(stockHistoryRepository.countByOperationType(StockOperationType.REDUCE))
                 .lowStockProducts(productRepository.countByQuantityLessThanAndDeletedFalse(10))
+                .totalInventoryValue(productRepository.getTotalInventoryValue())
                 .build();
     }
 }
