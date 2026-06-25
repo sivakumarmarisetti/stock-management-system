@@ -25,6 +25,7 @@ class ProductServiceTest {
     @Mock
     private ApplicationEventPublisher eventPublisher;
 
+
     @Mock
     private NotificationService notificationService;
 
